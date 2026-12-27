@@ -11,9 +11,11 @@ Cat ^w^ = 820
 Francisco = 730
 Nerio = 610 = owner
 Кабо-Верде 🇨🇻 = 420
-Benja = 400
+Benja = 420
 Bass = 360
 John = 320
 Kleiber🗣️🔥 = 310 = admin
 🏍️ = 220
 Tobal = 2530
+Benja = 420
+KaiUwU:3 = 310
