@@ -11,7 +11,7 @@ Cat ^w^ = 820
 Francisco = 750
 Nerio = 630 = owner
 Benja = 440
-Кабо-Верде 🇨🇻 = 450
+Кабо-Верде 🇨🇻 = 460
 Bass = 360
 John = 320
 Kleiber🗣️🔥 = 310 = admin
