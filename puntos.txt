@@ -5,7 +5,7 @@ Tobal = 2530
 Kevin 🟩 = 2020
 Diego = 1780
 aaxxxx = 1370
-bastian = 1070
+bastian = 1080
 ⸸𝕯𝖊𝖎𝖒𝖔𝖘⸸ = 960
 Cat ^w^ = 820
 Francisco = 730
@@ -15,5 +15,5 @@ Benja = 440
 Bass = 360
 John = 320
 Kleiber🗣️🔥 = 310 = admin
-KaiUwU:3 = 310
+KaiUwU:3 = 350
 🏍️ = 220
