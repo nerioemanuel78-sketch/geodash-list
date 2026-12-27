@@ -1,2 +1,0 @@
-# Nombre = nivel   (el más difícil va arriba)
-bastian = Poltergeist
