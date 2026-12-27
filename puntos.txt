@@ -16,3 +16,4 @@ Bass = 360
 John = 320
 Kleiber🗣️🔥 = 310 = admin
 🏍️ = 220
+Tobal = 2530
