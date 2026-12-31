@@ -1,0 +1,3 @@
+# Nombre | nivel | dificultad | link del video | imagen   (el más difícil arriba)
+bastian | Poltergeist | insane | https://vt.tiktok.com/ZStLpHGyM/ | poltergeist.jpg
+Diego | Acropolis | insane | https://nerioemanuel78-sketch.github.io/geodash-list/acropolis.mp4 | acropolis.jpg
